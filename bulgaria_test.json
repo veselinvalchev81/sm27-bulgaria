@@ -1,0 +1,35 @@
+{
+  "PlayerData": [
+    {
+      "ID": 10001,
+      "Forename": "Svetoslav",
+      "Surname": "Vutsov",
+      "ClubID": 706,
+      "Position": "Goalkeeper",
+      "DateOfBirth": "09/07/2002 (24)",
+      "Nationality": "Bulgaria"
+    },
+    {
+      "ID": 10002,
+      "Forename": "Martin",
+      "Surname": "Lukov",
+      "ClubID": 706,
+      "Position": "Goalkeeper",
+      "DateOfBirth": "05/07/1993 (33)",
+      "Nationality": "Bulgaria"
+    }
+  ],
+  "ClubData": [
+    {
+      "ID": 706,
+      "Name": "Levski Sofia",
+      "ShortName": "LEV"
+    }
+  ],
+  "LeagueData": [
+    {
+      "ID": 76,
+      "Name": "efbet Лига"
+    }
+  ]
+}
