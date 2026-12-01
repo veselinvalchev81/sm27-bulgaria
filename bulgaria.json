@@ -1,0 +1,50 @@
+{
+  "PlayerData": [
+    {
+      "ID": 1001,
+      "Forename": "Кирил",
+      "Surname": "Десподов",
+      "ImageURL": "<insert imageurl>"
+    }
+  ],
+  "ClubData": [
+    {
+      "ID": 2001,
+      "Name": "Лудогорец",
+      "ShortName": "LUD",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 2002,
+      "Name": "Левски София",
+      "ShortName": "LEV",
+      "ImageURL": "<insert imageurl>"
+    },
+    {
+      "ID": 2003,
+      "Name": "ЦСКА",
+      "ShortName": "CSK",
+      "ImageURL": "<insert imageurl>"
+    }
+  ],
+  "LeagueData": [
+    {
+      "ID": 3001,
+      "Name": "efbet Лига",
+      "ImageURL": "<insert imageurl>"
+    }
+  ],
+  "CupData": [
+    {
+      "ID": 4001,
+      "Name": "Купа на България",
+      "ImageURL": "<insert imageurl>"
+    }
+  ],
+  "StadiumData": [
+    {
+      "ID": 5001,
+      "Name": "Хювефарма Арена"
+    }
+  ]
+}
