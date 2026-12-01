@@ -3695,7 +3695,7 @@
       "Forename": "Martin",
       "Surname": "Petrov",
       "ClubID": 3011,
-      "Position": "Defender",
+      "Position": "Centre-Back",
       "DateOfBirth": "01/01/2008 (18)",
       "Nationality": "Bulgaria",
       "ImageURL": ""
@@ -3785,7 +3785,7 @@
       "Forename": "Stanislav",
       "Surname": "Yordanov",
       "ClubID": 3011,
-      "Position": "Midfielder",
+      "Position": "Central Midfield",
       "DateOfBirth": "01/01/2008 (18)",
       "Nationality": "Bulgaria",
       "ImageURL": ""
@@ -4028,7 +4028,7 @@
       "Position": "Right-Back",
       "DateOfBirth": "27/05/2005 (21)",
       "Nationality": "Bulgaria",
-      "ImageURL": "https://cdn.soccerwiki.org/images/player/121286.png"
+      "ImageURL": ""
     },
     {
       "ID": 10404,
@@ -4055,7 +4055,7 @@
       "Forename": "Antonio",
       "Surname": "Bachev",
       "ClubID": 3012,
-      "Position": "Midfielder",
+      "Position": "Central Midfield",
       "DateOfBirth": "12/11/2009 (17)",
       "Nationality": "Bulgaria",
       "ImageURL": ""
@@ -4088,7 +4088,7 @@
       "Position": "Central Midfield",
       "DateOfBirth": "13/06/2008 (18)",
       "Nationality": "Bulgaria",
-      "ImageURL": "https://cdn.soccerwiki.org/images/player/123656.png"
+      "ImageURL": ""
     },
     {
       "ID": 10410,
@@ -4371,236 +4371,6 @@
       "ImageURL": ""
     },
     {
-      "ID": 10438,
-      "Forename": "Boris",
-      "Surname": "Gruev",
-      "ClubID": 3014,
-      "Position": "Goalkeeper",
-      "DateOfBirth": "24/04/2000 (26)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10439,
-      "Forename": "Martin",
-      "Surname": "Yankov",
-      "ClubID": 3014,
-      "Position": "Goalkeeper",
-      "DateOfBirth": "14/09/2004 (22)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10440,
-      "Forename": "Martin",
-      "Surname": "Mihaylov",
-      "ClubID": 3014,
-      "Position": "Centre-Back",
-      "DateOfBirth": "03/01/2000 (26)",
-      "Nationality": "Bulgaria",
-      "ImageURL": "https://cdn.soccerwiki.org/images/player/122244.png"
-    },
-    {
-      "ID": 10441,
-      "Forename": "Stefan",
-      "Surname": "Tsonkov",
-      "ClubID": 3014,
-      "Position": "Centre-Back",
-      "DateOfBirth": "24/01/1995 (31)",
-      "Nationality": "Bulgaria",
-      "ImageURL": "https://cdn.soccerwiki.org/images/player/108142.png"
-    },
-    {
-      "ID": 10442,
-      "Forename": "Christian",
-      "Surname": "Cabo",
-      "ClubID": 3014,
-      "Position": "Centre-Back",
-      "DateOfBirth": "28/10/2004 (22)",
-      "Nationality": "Senegal",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10443,
-      "Forename": "Miroslav",
-      "Surname": "Georgiev",
-      "ClubID": 3014,
-      "Position": "Centre-Back",
-      "DateOfBirth": "19/10/2005 (21)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10444,
-      "Forename": "Lucas",
-      "Surname": "Kouao",
-      "ClubID": 3014,
-      "Position": "Centre-Back",
-      "DateOfBirth": "05/03/2003 (23)",
-      "Nationality": "France, Cote d'Ivoire",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10445,
-      "Forename": "Robert",
-      "Surname": "Mazan",
-      "ClubID": 3014,
-      "Position": "Left-Back",
-      "DateOfBirth": "09/02/1994 (32)",
-      "Nationality": "Slovakia",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10446,
-      "Forename": "Aleksandar",
-      "Surname": "Krastev",
-      "ClubID": 3014,
-      "Position": "Left-Back",
-      "DateOfBirth": "06/04/2007 (19)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10447,
-      "Forename": "Dzhaner",
-      "Surname": "Sadetinov",
-      "ClubID": 3014,
-      "Position": "Defensive Midfield",
-      "DateOfBirth": "30/01/2006 (20)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10448,
-      "Forename": "Plamen",
-      "Surname": "Arshev",
-      "ClubID": 3014,
-      "Position": "Defensive Midfield",
-      "DateOfBirth": "03/02/2006 (20)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10449,
-      "Forename": "Yanko",
-      "Surname": "Angelov",
-      "ClubID": 3014,
-      "Position": "Defensive Midfield",
-      "DateOfBirth": "29/06/1993 (33)",
-      "Nationality": "Bulgaria",
-      "ImageURL": "https://cdn.soccerwiki.org/images/player/71659.png"
-    },
-    {
-      "ID": 10450,
-      "Forename": "Bozhidar",
-      "Surname": "Malinov",
-      "ClubID": 3014,
-      "Position": "Central Midfield",
-      "DateOfBirth": "27/09/2007 (19)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10451,
-      "Forename": "Todor",
-      "Surname": "Gergishanov",
-      "ClubID": 3014,
-      "Position": "Central Midfield",
-      "DateOfBirth": "28/01/2008 (18)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10452,
-      "Forename": "Emil",
-      "Surname": "Kuzev",
-      "ClubID": 3014,
-      "Position": "Central Midfield",
-      "DateOfBirth": "27/09/2009 (17)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10453,
-      "Forename": "Stiliyan",
-      "Surname": "Tisovski",
-      "ClubID": 3014,
-      "Position": "Attacking Midfield",
-      "DateOfBirth": "01/10/2003 (23)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10454,
-      "Forename": "Pepê",
-      "Surname": "",
-      "ClubID": 3014,
-      "Position": "Attacking Midfield",
-      "DateOfBirth": "15/06/2002 (24)",
-      "Nationality": "Brazil, Italy",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10455,
-      "Forename": "Ivan",
-      "Surname": "Tilev",
-      "ClubID": 3014,
-      "Position": "Left Winger",
-      "DateOfBirth": "05/01/1999 (27)",
-      "Nationality": "Bulgaria",
-      "ImageURL": "https://cdn.soccerwiki.org/images/player/108086.png"
-    },
-    {
-      "ID": 10456,
-      "Forename": "Yahcuroo",
-      "Surname": "Roemer",
-      "ClubID": 3014,
-      "Position": "Right Winger",
-      "DateOfBirth": "22/07/2001 (25)",
-      "Nationality": "Suriname, Netherlands",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10457,
-      "Forename": "Konstantin",
-      "Surname": "Pavlov",
-      "ClubID": 3014,
-      "Position": "Right Winger",
-      "DateOfBirth": "14/08/2005 (21)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10458,
-      "Forename": "Ivaylo",
-      "Surname": "Mihaylov",
-      "ClubID": 3014,
-      "Position": "Centre-Forward",
-      "DateOfBirth": "28/07/2000 (26)",
-      "Nationality": "Bulgaria",
-      "ImageURL": "https://cdn.soccerwiki.org/images/player/112284.png"
-    },
-    {
-      "ID": 10459,
-      "Forename": "Mariyan",
-      "Surname": "Vangelov",
-      "ClubID": 3014,
-      "Position": "Centre-Forward",
-      "DateOfBirth": "04/04/2003 (23)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
-      "ID": 10460,
-      "Forename": "Pavlin",
-      "Surname": "Lyutskanov",
-      "ClubID": 3014,
-      "Position": "Striker",
-      "DateOfBirth": "01/01/2009 (17)",
-      "Nationality": "Bulgaria",
-      "ImageURL": ""
-    },
-    {
       "ID": 10461,
       "Forename": "Konstantin",
       "Surname": "Kostadinov",
@@ -4635,7 +4405,7 @@
       "Forename": "Martin",
       "Surname": "Krastev",
       "ClubID": 3015,
-      "Position": "Defender",
+      "Position": "Centre-Back",
       "DateOfBirth": "01/03/2008 (18)",
       "Nationality": "Bulgaria",
       "ImageURL": ""
@@ -4855,10 +4625,10 @@
       "Forename": "Martin",
       "Surname": "Georgiev",
       "ClubID": 3015,
-      "Position": "Striker",
+      "Position": "Centre-Forward",
       "DateOfBirth": "22/08/2009 (17)",
       "Nationality": "Bulgaria",
-      "ImageURL": "https://cdn.soccerwiki.org/images/player/121286.png"
+      "ImageURL": ""
     },
     {
       "ID": 10487,
@@ -4885,7 +4655,7 @@
       "Forename": "Kristian",
       "Surname": "Stoilkov",
       "ClubID": 3016,
-      "Position": "Defender",
+      "Position": "Centre-Back",
       "DateOfBirth": "01/01/2008 (18)",
       "Nationality": "Bulgaria",
       "ImageURL": ""
@@ -4995,7 +4765,7 @@
       "Forename": "Kaloyan",
       "Surname": "Dokovski",
       "ClubID": 3016,
-      "Position": "Midfielder",
+      "Position": "Central Midfield",
       "DateOfBirth": "01/01/2006 (20)",
       "Nationality": "Bulgaria",
       "ImageURL": ""
@@ -5233,12 +5003,6 @@
       "Name": "Spartak Pleven",
       "ShortName": "SPP",
       "ImageURL": "https://cdn.soccerwiki.org/images/logos/clubs/2596.png"
-    },
-    {
-      "ID": 3014,
-      "Name": "Hebar",
-      "ShortName": "HB1",
-      "ImageURL": "https://cdn.soccerwiki.org/images/logos/clubs/5392.png"
     },
     {
       "ID": 3015,
